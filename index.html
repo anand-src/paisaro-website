@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paisaro Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Paisaro, an offline personal finance and expense-tracking Android app." />
+  <style>
+    :root {
+      --forest-900: #0f2e1f;
+      --forest-800: #16422d;
+      --forest-700: #1e563b;
+      --forest-600: #266b4a;
+      --lime-500: #84cc16;
+      --lime-400: #a3e635;
+      --lime-100: #ecfccb;
+      --lime-50: #f7fee7;
+      --bg-page: #f5f8f6;
+      --bg-card: #ffffff;
+      --text-main: #1a2820;
+      --text-muted: #4b6155;
+      --border-subtle: #dbe6df;
+      --shadow-card: 0 4px 20px rgba(15, 46, 31, 0.06);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, var(--forest-900) 0%, var(--forest-700) 100%);
+      color: #ffffff;
+      padding: 3rem 1.25rem 3.5rem;
+      border-bottom: 4px solid var(--lime-500);
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: rgba(163, 230, 53, 0.14);
+      border: 1px solid rgba(163, 230, 53, 0.38);
+      color: var(--lime-400);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--lime-400);
+      display: inline-block;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 1.25rem;
+      font-size: 1.0625rem;
+      color: #d6e8dd;
+      max-width: 620px;
+    }
+
+    .last-updated {
+      display: inline-block;
+      font-size: 0.875rem;
+      color: #e6f2eb;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 780px;
+      margin: -1.75rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: 2rem 2.25rem;
+    }
+
+    /* At-a-glance Summary */
+    .summary-box {
+      background-color: var(--lime-50);
+      border: 1px solid #d9f99d;
+      border-left: 4px solid var(--lime-500);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .summary-box h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--forest-900);
+    }
+
+    .summary-box p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    /* Quick Navigation */
+    .toc {
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .toc-title {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin: 0 0 0.75rem;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .toc-links a {
+      display: inline-block;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--forest-800);
+      background-color: #eef5f0;
+      border: 1px solid var(--border-subtle);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-links a:hover,
+    .toc-links a:focus-visible {
+      background-color: var(--lime-100);
+      border-color: var(--lime-500);
+      color: var(--forest-900);
+      outline: none;
+    }
+
+    /* Policy Sections */
+    section.policy-section {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+      scroll-margin-top: 1.25rem;
+    }
+
+    section.policy-section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    section.policy-section h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--forest-800);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    section.policy-section h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 1.15em;
+      background-color: var(--lime-500);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--forest-900);
+    }
+
+    a.email-link {
+      color: var(--forest-700);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--lime-500);
+      text-underline-offset: 3px;
+    }
+
+    a.email-link:hover,
+    a.email-link:focus-visible {
+      color: var(--forest-900);
+      background-color: var(--lime-100);
+      border-radius: 3px;
+    }
+
+    /* Contact Card */
+    .contact-box {
+      background-color: #f4f8f5;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.35rem;
+      margin-top: 0.75rem;
+    }
+
+    /* Footer */
+    .footer {
+      max-width: 780px;
+      margin: 1.5rem auto 0;
+      padding: 0 1.25rem;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    /* Mobile Adjustments */
+    @media (max-width: 640px) {
+      .hero {
+        padding: 2.25rem 1.1rem 2.75rem;
+      }
+
+      .container {
+        padding: 0 0.85rem;
+        margin-bottom: 2rem;
+      }
+
+      .card {
+        padding: 1.35rem 1.2rem;
+        border-radius: 12px;
+      }
+
+      section.policy-section h2 {
+        font-size: 1.175rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .hero {
+        background: #ffffff;
+        color: #000000;
+        border-bottom: 2px solid #000000;
+        padding: 1rem 0;
+      }
+
+      .hero-subtitle,
+      .last-updated,
+      .brand-badge {
+        color: #333333;
+        background: none;
+        border-color: #999999;
+      }
+
+      .container {
+        margin: 1rem 0;
+        padding: 0;
+      }
+
+      .card {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+      }
+
+      .toc {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-badge">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Paisaro
+      </div>
+      <h1>Paisaro Privacy Policy</h1>
+      <p class="hero-subtitle">
+        Paisaro is an offline personal finance and expense-tracking app for Android. This policy explains what information you enter in the app, how it is stored, and how you control it.
+      </p>
+      <div class="last-updated">Last updated: November 28, 2026</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="summary-box">
+        <h2>Privacy at a Glance</h2>
+        <p>
+          Paisaro works offline on your device. Your profile details and financial records are stored locally on your device and are not sent to the developer. The current app has no cloud sync, no advertising, no analytics, and does not connect to banks or transfer money.
+        </p>
+      </div>
+
+      <nav class="toc" aria-label="Policy sections">
+        <p class="toc-title">On this page</p>
+        <ul class="toc-links">
+          <li><a href="#information-entered">Information Entered</a></li>
+          <li><a href="#use-and-sharing">Use &amp; Sharing</a></li>
+          <li><a href="#storage-and-security">Storage &amp; Security</a></li>
+          <li><a href="#backups">Backups &amp; Exports</a></li>
+          <li><a href="#permissions">Permissions</a></li>
+          <li><a href="#retention-and-deletion">Retention &amp; Deletion</a></li>
+          <li><a href="#policy-updates">Policy Updates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section id="information-entered" class="policy-section">
+        <h2>1. Information Entered</h2>
+        <p>
+          When you use Paisaro, you may choose to enter personal and financial information directly into the app:
+        </p>
+        <ul>
+          <li><strong>Profile details:</strong> A profile name, an optional email address, and an optional profile photo.</li>
+          <li><strong>Financial records:</strong> Account names, income and expense transactions, transaction amounts, dates, notes, categories, labels, budgets, loans, EMIs, and lending records.</li>
+        </ul>
+        <p>
+          All of this information is entered directly by you so the app can organize your records, generate reports, and show local reminders.
+        </p>
+      </section>
+
+      <section id="use-and-sharing" class="policy-section">
+        <h2>2. How Information Is Used and Shared</h2>
+        <p>
+          Paisaro uses the information you enter solely to provide its offline personal finance features on your device, including tracking balances, creating reports, and scheduling local reminders.
+        </p>
+        <ul>
+          <li><strong>No developer data collection:</strong> The current app does not send your profile or financial records to the developer.</li>
+          <li><strong>No cloud sync, ads, or analytics:</strong> The current app does not include cloud synchronization, advertising, or analytics services.</li>
+          <li><strong>No banking or payments:</strong> The current app does not connect to banks, process payments, or transfer money.</li>
+        </ul>
+        <p>
+          Because your data stays on your device, Paisaro does not share your records with third parties unless you choose to export a backup or CSV file to a third-party storage provider or app.
+        </p>
+      </section>
+
+      <section id="storage-and-security" class="policy-section">
+        <h2>3. Storage and Security</h2>
+        <p>
+          Paisaro stores your profile and financial records locally on your device.
+        </p>
+        <ul>
+          <li><strong>Optional app lock:</strong> You can enable an app lock using a PIN, and you may also use your device's biometrics. Biometric verification is handled by your device.</li>
+          <li><strong>Important note on database encryption:</strong> The optional app lock restricts access to the app interface, but it does not encrypt the local database.</li>
+          <li><strong>Recovery copy during restore:</strong> Before restoring a backup, the app may create an encrypted recovery copy in its private device storage to help protect your data during the restore process.</li>
+        </ul>
+      </section>
+
+      <section id="backups" class="policy-section">
+        <h2>4. Backups and Exports</h2>
+        <p>
+          You can export backups and CSV files from Paisaro to any location you choose on your device or through a storage provider you select.
+        </p>
+        <ul>
+          <li><strong>Optional backup password:</strong> You can choose whether to protect an exported backup with a password. Password-protected backups are encrypted.</li>
+          <li><strong>Unencrypted exports:</strong> CSV files and backups exported without a password are readable without decryption. Keep those files in a secure location.</li>
+          <li><strong>Third-party storage providers:</strong> If you save an exported backup or CSV file to a third-party storage provider (such as a cloud drive), that provider's privacy practices apply to the file stored there.</li>
+        </ul>
+      </section>
+
+      <section id="permissions" class="policy-section">
+        <h2>5. Permissions</h2>
+        <p>
+          Paisaro requests only the device access needed for its features:
+        </p>
+        <ul>
+          <li><strong>Local notifications:</strong> Used to deliver reminders you set within the app.</li>
+          <li><strong>System file and photo picker:</strong> Used only when you choose to select a profile photo or pick a backup or export file through your device's system picker.</li>
+        </ul>
+      </section>
+
+      <section id="retention-and-deletion" class="policy-section">
+        <h2>6. Retention and Deletion</h2>
+        <p>
+          Your records remain on your device for as long as you keep them. You have full control over deleting your data:
+        </p>
+        <ul>
+          <li><strong>In-app deletion:</strong> You can erase your local app data at any time through Paisaro's Settings.</li>
+          <li><strong>Uninstall or clear data:</strong> Uninstalling the app or clearing the app's data in your device settings removes all local records stored by Paisaro.</li>
+          <li><strong>Exported files:</strong> Backups and CSV files that you exported outside the app are not removed when you erase app data or uninstall Paisaro. You must delete those exported files separately from the locations where you saved them.</li>
+        </ul>
+      </section>
+
+      <section id="policy-updates" class="policy-section">
+        <h2>7. Policy Updates</h2>
+        <p>
+          This privacy policy may be updated from time to time if Paisaro's features or data practices change. When updates are made, the "Last updated" date at the top of this page will be revised accordingly.
+        </p>
+      </section>
+
+      <section id="contact" class="policy-section">
+        <h2>8. Contact</h2>
+        <p>
+          If you have any questions or concerns about this privacy policy or how Paisaro handles your information, please contact support:
+        </p>
+        <div class="contact-box">
+          <strong>Email:</strong>
+          <a class="email-link" href="mailto:paisaro.support@gmail.com">paisaro.support@gmail.com</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Paisaro &bull; Privacy Policy</p>
+  </footer>
+</body>
+</html>
